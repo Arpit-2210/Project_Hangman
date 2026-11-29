@@ -45,7 +45,6 @@ Run on Windows:
 - `hangman.c` – Main source code
 - `screenshots/` – Project screenshots
 - `Project_Report.pdf` – Project documentation
-- `Concepts_Explanation.pdf` – C concepts and explanations
 
 ## Author
 Arpit Sharma
