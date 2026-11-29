@@ -1,4 +1,3 @@
-# Project_Hangman
 # Hangman Challenge – C Programming Mini Project
 
 ## Project Overview
